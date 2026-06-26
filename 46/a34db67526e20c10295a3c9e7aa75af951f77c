@@ -1,0 +1,21 @@
+.gitignore
+  s_f7964a9f1fd108::t_ad84b3c3cefd44 1
+flake.nix
+  s_f7964a9f1fd108::t_7a3b30dcdeff9e 1-123
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "46a34db67526e20c10295a3c9e7aa75af951f77c",
+  "prompts": {},
+  "sessions": {
+    "s_f7964a9f1fd108": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7c00f33a-b14b-440b-a3d6-2e72a8daec8c",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Robert DeLanghe <1240090+bdelanghe@users.noreply.github.com>"
+    }
+  }
+}
